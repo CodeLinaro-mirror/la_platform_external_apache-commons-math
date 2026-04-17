@@ -6,11 +6,12 @@ third_party {
     type: HOMEPAGE
     value: "https://github.com/apache/commons-math"
   }
-  url {
-    type: ARCHIVE
-    value: "https://github.com/apache/commons-math/archive/MATH_2_2.zip"
+  identifier {
+    type: "Git"
+    value: "https://github.com/apache/commons-math.git"
+    version: "98ebcc6bb298e62e35f895d59fca51b8c4c2d443"
+    closest_version: "MATH_2_2"
   }
-  version: "MATH_2_2"
   license_type: NOTICE
   last_upgrade_date {
     year: 2011
